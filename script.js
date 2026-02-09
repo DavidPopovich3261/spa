@@ -77,4 +77,6 @@ news.addEventListener("submit", (event) => {
     let n= Object.fromEntries(new FormData(news).entries())
     n.source = {"name":n.name}
     data.push(n)
+    localStorage.setItem("data", JSON.stringify(data))
+    window.location.reload()
 })
