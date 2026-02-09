@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <button id="gohome" onclick=gohome()>home</button>
+        <button id="goCstory" onclick=gostory()>create story</button>
+    </nav>
+    <main id="main">
+        <div id="home"></div>
+        <div id="create">
+            <form id="new">
+                <input type="text" name="name" placeholder="מקור">
+                <input type="url" name="image" id="image" placeholder="קישור לתמונה">
+                <input type="text" name="title" placeholder="כותרת">
+                <textarea name="description" id="description" rows="5" placeholder="תקציר"></textarea>
+                <textarea name="content" id="content" rows="10" placeholder="כתבה"></textarea>
+                <button type="reset">נקה</button>
+                <button type="submit">שלח</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
